@@ -1,6 +1,193 @@
 {
   "reports": [
     {
+      "id": "7723f8192cbf",
+      "title": "Prenuvo’s Andrew Lacy on making healthcare proactive",
+      "url": "https://www.mckinsey.com/featured-insights/prenuvos-andrew-lacy-on-making-healthcare-proactive",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-13T00:00:00+00:00",
+      "summary": "The founder of the whole-body MRI company explains why disease is a process, not binary, and how data and coaching can change a patient’s health trajectory.",
+      "has_full_text": false
+    },
+    {
+      "id": "ffbac5ca5b7c",
+      "title": "Always orbiting: How consumers plan travel experiences now",
+      "url": "https://www.mckinsey.com/industries/travel/our-insights/always-orbiting-how-consumers-plan-travel-experiences-now",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-13T00:00:00+00:00",
+      "summary": "Most travelers keep researching after they book a trip. The travel industry needs to spark interest early, stay engaged with customers, and give them reasons to stick with their original choices.",
+      "has_full_text": false
+    },
+    {
+      "id": "448359cebdc9",
+      "title": "Separating signal from noise: The always-on finance intelligence layer",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/separating-signal-from-noise-the-always-on-finance-intelligence-layer",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-13T00:00:00+00:00",
+      "summary": "A suite of AI-powered tools can be integrated into finance functions to dramatically improve decision-making. Here’s how.",
+      "has_full_text": false
+    },
+    {
+      "id": "d144ba3217a0",
+      "title": "Programmatic M&A in Australia: The most reliable way to unlock value",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/programmatic-m-and-a-in-australia-the-most-reliable-way-to-unlock-value",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-12T00:00:00+00:00",
+      "summary": "Fewer than one in 20 Australian-listed companies pursued programmatic M&A over the past decade, but they delivered the highest excess shareholder returns of any cohort.",
+      "has_full_text": false
+    },
+    {
+      "id": "4a111e4a4c62",
+      "title": "Rural healthcare and America’s $340 billion workforce earnings opportunity",
+      "url": "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/rural-healthcare-and-americas-340-billion-dollar-workforce-earnings-opportunity",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-12T00:00:00+00:00",
+      "summary": "Rural facilities are closing as staffing shortages worsen. Yet 38 million “bridge workers”—nearly 100 times the national workforce shortage—could move into nursing and allied health roles and gain economic mobility.",
+      "has_full_text": false
+    },
+    {
+      "id": "a106a1a1b5a5",
+      "title": "Proving AI’s business value: Views from PayPal Ads SVP and GM Mark Grether",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/proving-ais-business-value-views-from-paypal-ads-svp-and-gm-mark-grether",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-12T00:00:00+00:00",
+      "summary": "PayPal Ads’ Mark Grether describes how marketers connect technology investment to measurable outcomes by using proprietary transaction data, CMO–CFO alignment, and changes to customer journeys.",
+      "has_full_text": false
+    },
+    {
+      "id": "650dfe0db8b4",
+      "title": "The Achilles’ heel of global trade: Building resilience where it matters most",
+      "url": "https://www.mckinsey.com/mgi/our-research/the-achilles-heel-of-global-trade-building-resilience-where-it-matters-most",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-12T00:00:00+00:00",
+      "summary": "International trade has been resilient, but important vulnerabilities lurk beneath the surface. Identifying and managing these Achilles’ heels could help unlock new markets, products, and economic growth.",
+      "has_full_text": false
+    },
+    {
+      "id": "8e2014b0d483",
+      "title": "Beyond delivery: The human and economic toll of preeclampsia in the US",
+      "url": "https://www.mckinsey.com/mhi/our-insights/beyond-delivery-the-human-and-economic-toll-of-preeclampsia-in-the-us",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-12T00:00:00+00:00",
+      "summary": "Preeclampsia affects about one in 11 births a year in the United States, causing complications for mothers and babies and contributing to $28 billion in costs. More innovation and investment could help.",
+      "has_full_text": false
+    },
+    {
+      "id": "96258e401452",
+      "title": "Shaping the intelligent age: How Europe can thrive",
+      "url": "https://www.mckinsey.com/featured-insights/insights-on-europe/shaping-the-intelligent-age-how-europe-can-thrive",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-12T00:00:00+00:00",
+      "summary": "Europe has been one of the winners of the industrial age, but it cannot win the intelligent age on cost alone; it must win on innovation and scale.",
+      "has_full_text": false
+    },
+    {
+      "id": "0e39b9f32bbf",
+      "title": "Reinventing business planning with agentic AI",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-10T00:00:00+00:00",
+      "summary": "Combining better forecasting with AI agents will turn planning into a more continuous, intelligent, and responsive decision-making system—and reduce the manual work required to turn forecasts into action.",
+      "has_full_text": false
+    },
+    {
+      "id": "e5c374d40dc5",
+      "title": "Brilliant Moves: Coffee with The Coca-Cola Company CEO Henrique Braun",
+      "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/brilliant-moves-coffee-with-the-coca-cola-company-ceo-henrique-braun",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-10T00:00:00+00:00",
+      "summary": "The Coca-Cola Company’s Henrique Braun and McKinsey’s Vik Malhotra discuss how an enduring institution keeps moving forward, and why staying constructively discontented may be the secret to staying relevant.",
+      "has_full_text": false
+    },
+    {
+      "id": "4dc2f9e0e8ae",
+      "title": "System advantage: The new source of value in chemicals",
+      "url": "https://www.mckinsey.com/industries/chemicals/our-insights/system-advantage-the-new-source-of-value-in-chemicals",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-10T00:00:00+00:00",
+      "summary": "As the favorable conditions that long supported the chemicals industry fade, advantage is being redefined around where companies compete and how they operate, innovate, and deploy their cash.",
+      "has_full_text": false
+    },
+    {
+      "id": "4673dcbf386a",
+      "title": "The new realities of grocery retail in the Americas and Europe",
+      "url": "https://www.mckinsey.com/industries/retail/our-insights/the-new-realities-of-grocery-retail-in-the-americas-and-europe",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-10T00:00:00+00:00",
+      "summary": "From AI and private brands to premium products and wellness-focused shopping, grocery retailers face new opportunities—and hard choices.",
+      "has_full_text": false
+    },
+    {
+      "id": "b13a5203248e",
+      "title": "Global Banking Annual Review 2026: The AI disruption dividend",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-10T00:00:00+00:00",
+      "summary": "Banking outdid itself—again—earning a record $1.3 trillion in profits in 2025. Now the AI disruption dividend is up for grabs, and it will go to the banks that move with precision and speed. This time, there is no grace period.",
+      "has_full_text": false
+    },
+    {
+      "id": "1fdf7fedead0",
+      "title": "Beyond agency boundaries: Building a statewide approach to customer experience",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/beyond-agency-boundaries-building-a-statewide-approach-to-customer-experience",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-09T00:00:00+00:00",
+      "summary": "As expectations for government evolve, three opportunities can help US states strengthen customer experience and service delivery to better meet residents’ needs.",
+      "has_full_text": false
+    },
+    {
+      "id": "dbc35947f025",
+      "title": "Future of healthcare: Extinction or accelerated evolution?",
+      "url": "https://www.mckinsey.com/industries/healthcare/our-insights/the-future-of-healthcare",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-09T00:00:00+00:00",
+      "summary": "Shapers of healthcare’s future must evolve under relentless economic pressure. To avoid extinction, they must harness AI and biopharma breakthroughs to innovate clinical and business models.",
+      "has_full_text": false
+    },
+    {
+      "id": "dc167b4fb86d",
+      "title": "How CFOs can make AI pay off",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-cfos-can-make-ai-pay-off",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-09T00:00:00+00:00",
+      "summary": "Creating value from AI in finance—and beyond—requires setting measurable targets and redesigning processes. Here’s how.",
+      "has_full_text": false
+    },
+    {
       "id": "9fcffc021e6b",
       "title": "Could aviation at last be close to earning its wings?",
       "url": "https://www.mckinsey.com/industries/travel/our-insights/could-aviation-at-last-be-close-to-earning-its-wings",
@@ -86,6 +273,50 @@
       "via": "",
       "date": "2026-11-06T00:00:00+00:00",
       "summary": "当大模型从数字世界走向物理世界，一场关于“如何理解真实”的技术路线之争激烈上演。\n近日，「甲子光年」独家获悉，具身通用大模型与机器人公司“影身智能”宣布，已连续完成天使轮、天使+轮及Pre-A轮融资，累计融资金额近亿元。\n具体来看，影身智能天使及天使+轮由恒生电子领投，松禾资本、杭州润苗基金、北京未来星、东莞人才基金跟投，浩观资本担任财务顾问；Pre-A轮由深高投领投，晓池资本与老股东卓源亚洲共同参与，蓝桥资本担任财务顾问；在此之前，公司曾于2024年完成数千万元种子轮融资，投资方包括卓源亚洲、杭州西湖科创投等。\n影身智能创始人&CEO闵伟是清华大学工学博士，前阿里巴巴机器人团队技术负责人，在",
+      "has_full_text": true
+    },
+    {
+      "id": "65661300617c",
+      "title": "从能用到进入生产：腾讯如何构建企业级Agent生产力系统",
+      "url": "https://www.jazzyear.com/article_info.html?id=1903",
+      "source": "甲子光年(官网)",
+      "category": "科技/AI",
+      "via": "",
+      "date": "2026-11-06T00:00:00+00:00",
+      "summary": "从个人助手到组织级生产力系统。\n作者｜田思奇\n作者｜栗子\n每到月底，销售负责人都要弄清哪些客户回款逾期，以及逾期的原因。对企业Agent来说，这远比查一张报表复杂。它需要连接客户管理、合同和财务系统，核对发票与跟进记录。同一个问题，销售只能看自己负责的客户，主管可以查看获授权的团队数据，财务人员的权限又不一样。\n这是腾讯云智能体开发平台ADP负责人马雁翔在腾讯全球数字生态大会上举的例子。模型已经能理解指令、调用工具，但各家企业有自己的流程和权限。Agent能否真正完成工作，取决于它是否理解这些规则，能否跨系统执行任务。\nAI投入能否兑现为业务价值的问题也愈发突出。Gartner在2026年10",
+      "has_full_text": true
+    },
+    {
+      "id": "c103b54e6f3d",
+      "title": "Aether AI发布首个因果世界模型，世界模型开始思考“行动背后的因果”",
+      "url": "https://www.jazzyear.com/article_info.html?id=1884",
+      "source": "甲子光年(官网)",
+      "category": "科技/AI",
+      "via": "",
+      "date": "2026-11-06T00:00:00+00:00",
+      "summary": "一张新榜单能证明什么，又不能证明什么。\n作者｜七月\n编辑｜栗子\n假设一台双臂机器人正在把罐子放进锅里。\n头部相机显示任务已经完成，左腕画面里的罐子却还留在夹爪中；右腕画面里，另一只机械臂甚至出现了不该发生的移动。三段视频分开看都足够流畅，合在一起，物理世界却裂成了三份。\n机器人不会被一段好看的视频安抚，它必须在同一个世界里行动。\n这正是TriWorldBench（首个面向机器人三视角视频生成与理解的具身世界模型评测基准）想解决的问题。过去，机器人世界模型的评测往往盯着单一外部视角，看画面是否清晰、连贯、接近参考视频。TriWorldBench同时检查头部、左腕和右腕三个视角，要求它们描述同一次",
+      "has_full_text": true
+    },
+    {
+      "id": "d2f221810c78",
+      "title": "对话万联易达向彪：当AI开始替企业谈生意，产业互联网会怎样？",
+      "url": "https://www.jazzyear.com/article_info.html?id=1900",
+      "source": "甲子光年(官网)",
+      "category": "科技/AI",
+      "via": "",
+      "date": "2026-11-06T00:00:00+00:00",
+      "summary": "从企业内部提效到跨企业交易，WanSurfing试图把智能体带入产业经营的核心环节。\n作者｜王博\n一笔100吨碳酸锂的采购，需要多少人、谈多久？\n在2026年世界互联网大会乌镇峰会期间举办的“2026产业智能体互联网峰会——AI重构生产性服务”乌镇咖荟上，万联易达集团副总裁杜新凯针对这个问题进行了一场模拟演示。让人有些惊讶的是，这笔采购主要是由供需双方的智能体推进，澄清品级、交期与交付地，匹配候选企业，磋商报价和付款条件，再由采购、质量、财务、法务等智能体汇总方案与待决事项，总体用时就几分钟。企业主只在授权、决策及验收环节介入。\n这场演示对应的，是万联易达当天发布的产业智能体互联网核心产品Wa",
+      "has_full_text": true
+    },
+    {
+      "id": "9df9192acc25",
+      "title": "客服智能体走到“上岗”前夜，企业还要跨过几道门槛？",
+      "url": "https://www.jazzyear.com/article_info.html?id=1905",
+      "source": "甲子光年(官网)",
+      "category": "科技/AI",
+      "via": "",
+      "date": "2026-11-06T00:00:00+00:00",
+      "summary": "10月23日至24日，iRTE2026实时智能大会将在北京悠唐皇冠假日酒店举行。\n如果说过去两年，企业谈论客服智能体时最关心的问题还是“AI能不能像真人一样对话”，那么现在，问题已经变成了：它能不能真正把事情办完？\n在演示环境里，一个Voice Agent可以声音自然、应答流畅。但进入真实业务后，它面对的是随时可能打断的用户、不断变化的需求，以及必须被准确执行的服务流程。问题有没有解决、业务有没有办理、订单有没有转化、成本能否算清，才是客服智能体能否进入生产环境的真正标准。\n围绕这些正在发生的产业变化，10月23日至24日，iRTE2026实时智能大会将在北京悠唐皇冠假日酒店举行。大会特别设置",
       "has_full_text": true
     },
     {
@@ -229,6 +460,17 @@
       "via": "",
       "date": "2026-11-03T00:00:00+00:00",
       "summary": "Climate adaptation delivers benefits far greater than its costs, but investment lags. What are the barriers to scaling adaptation and how could they be overcome?",
+      "has_full_text": false
+    },
+    {
+      "id": "cab959d92683",
+      "title": "McKinsey Global Institute: Climate adaptation could need $1.2 trillion a year by 2050. $690 billion of it is stuck",
+      "url": "https://www.mckinsey.com/mgi/media-center/climate-adaptation-could-need-1-point-2-trillion-a-year-by-2050-690-billion-of-it-is-stuck",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-03T00:00:00+00:00",
+      "summary": "After a sweltering summer on both sides of the Atlantic and a fall marked by storms in the Pacific, climate adaptation will be top of mind for many attending this year’s COP. Yet new research from the McKinsey Global Institute suggests that by 2050, the world could be leaving $690 billion in potential annual adaptation spending on the table, write Mekala Krishnan, Kanmani Chockalingam, and Sylvain Johansson in Fortune.",
       "has_full_text": false
     },
     {
