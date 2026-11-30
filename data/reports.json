@@ -1,6 +1,116 @@
 {
   "reports": [
     {
+      "id": "9a6d543e9256",
+      "title": "State of Fashion 2027: Designing the next wave of growth",
+      "url": "https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-30T00:00:00+00:00",
+      "summary": "In a low-growth 2027, there are still emerging demand pockets, from hot spot US cities to Gen Z's small splurges, while AI makes it cheaper than ever for new brands to compete.",
+      "has_full_text": false
+    },
+    {
+      "id": "9e1a498b6234",
+      "title": "A blueprint for the United Kingdom’s next era of growth",
+      "url": "https://www.mckinsey.com/uk/our-insights/a-blueprint-for-the-united-kingdoms-next-era-of-growth",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-27T00:00:00+00:00",
+      "summary": "After years of economic stagnation, the United Kingdom has an opportunity to renew its economic dynamism through investment.",
+      "has_full_text": false
+    },
+    {
+      "id": "8a3306b18bf8",
+      "title": "The AI readiness gap",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-ai-readiness-gap",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-24T00:00:00+00:00",
+      "summary": "Employees are ready for the AI transition. What’s preventing leaders from turning that readiness into results?",
+      "has_full_text": false
+    },
+    {
+      "id": "ddcb6d01cd24",
+      "title": "Regaining the competitiveness of Europe’s industrials the European way",
+      "url": "https://www.mckinsey.com/industries/industrials/our-insights/regaining-the-competitiveness-of-europes-industrials-the-european-way",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-24T00:00:00+00:00",
+      "summary": "Our research shows that 45 percent of European industrial companies exhibit heightened levels of financial stress or even distress. Six proven turnaround approaches show how companies can respond.",
+      "has_full_text": false
+    },
+    {
+      "id": "01ac3211c271",
+      "title": "What is the agentic factory? An update to the machinery of transformation for financial-services businesses",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/what-is-the-agentic-factory-an-update-to-the-machinery-of-transformation-for-financial-services-businesses",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-24T00:00:00+00:00",
+      "summary": "An agentic factory is a centralized model to accelerate the development of effective agentic systems.",
+      "has_full_text": false
+    },
+    {
+      "id": "629751396015",
+      "title": "What it really takes to get value from AI: Highlights from McKinsey Media Day",
+      "url": "https://www.mckinsey.com/featured-insights/what-it-really-takes-to-get-value-from-ai-highlights-from-mckinsey-media-day",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-23T00:00:00+00:00",
+      "summary": "Companies are pouring money into AI, but few see returns. McKinsey leaders explain what separates the few—from picking problems to redesigning roles.",
+      "has_full_text": false
+    },
+    {
+      "id": "8e491f7dd588",
+      "title": "The unit of activation: How industrial companies can make AI work",
+      "url": "https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-23T00:00:00+00:00",
+      "summary": "Industrial companies won’t unlock AI’s full potential by adding new tools to old processes. They need to redesign workflows—and a practical way to make that transformation happen.",
+      "has_full_text": false
+    },
+    {
+      "id": "3e78be502e44",
+      "title": "AI economics in action: What four companies have done and learned",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-economics-in-action-what-four-companies-have-done-and-learned",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-23T00:00:00+00:00",
+      "summary": "As the cost of AI increases, some companies have found a way to lower expenses and improve outcomes.",
+      "has_full_text": false
+    },
+    {
+      "id": "d0ba7c548ef6",
+      "title": "Is Japan due for a business reset?",
+      "url": "https://www.mckinsey.com/featured-insights/future-of-asia/future-of-asia-podcasts/is-japan-due-for-a-business-reset",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-23T00:00:00+00:00",
+      "summary": "After three decades of stagnant economic growth, a new McKinsey report shows how Japan could unlock its potential through a new era of corporate dynamism.",
+      "has_full_text": false
+    },
+    {
+      "id": "7d007c9d641e",
+      "title": "Rewiring GCC countries for AI: Realizing value in government",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/rewiring-gcc-countries-for-ai-realizing-value-in-government",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-23T00:00:00+00:00",
+      "summary": "AI use is near universal in the Gulf Cooperation Council, but value creation has not kept pace. In the public sector, turning adoption into impact requires attention to delivery and sovereignty issues.",
+      "has_full_text": false
+    },
+    {
       "id": "e2252a4a3c13",
       "title": "The new consolidation: M&A shifts in European consumer tech and media",
       "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-new-consolidation-m-and-a-shifts-in-european-consumer-tech-and-media",
@@ -130,6 +240,17 @@
       "via": "",
       "date": "2026-11-18T00:00:00+00:00",
       "summary": "How does a 150-year-old engineering company become a growth champion? McKinsey Partner Jerome Königsfeld interviews two leaders from HOCHTIEF PPP Solutions to learn about their innovation playbook.",
+      "has_full_text": false
+    },
+    {
+      "id": "3ba3ffe8c3a8",
+      "title": "What is cloud computing? -test1",
+      "url": "https://www.mckinsey.com/our-people/what-is-cloud-computing1-for-product-testing-only---hidden-from-search",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-18T00:00:00+00:00",
+      "summary": "Cloud computing allows companies to store their infrastructures remotely via the internet, ultimately reducing costs and creating value.",
       "has_full_text": false
     },
     {
@@ -537,6 +658,39 @@
       "via": "",
       "date": "2026-11-06T00:00:00+00:00",
       "summary": "用孵化生态把世界模型推向产业。\n作者｜张麟\n编辑｜王博\n一个由地方政府举办的行业性赛事，究竟能创造出多大的影响力？又会让技术和产业产生怎样的变革？琶洲正在试图回答这一问题。\n「甲子光年」获悉，近日，广州市人民政府主办的第五届琶洲算法大赛中，专设的世界模型生态合作赛已经进入决赛阶段。按计划，决赛将在11月中旬完赛。\n入围决赛的企业包括智能驾驶赛道的中国科学技术大学LinkW团队、清华大学DriveCrown团队、广州市城市规划勘测设计研究院有限公司观象智行团队、北京理工大学wswspqz团队、华东师范大学勿忘我团队、南方科技大学硅纺锤体团队等；人本世界模型赛道的深圳大学chaolab团队、清华大",
+      "has_full_text": true
+    },
+    {
+      "id": "c2bb9f7bbe7c",
+      "title": "李沐出任Aimotion联合创始人兼CTO，世界模型开始“做生意”",
+      "url": "https://www.jazzyear.com/article_info.html?id=1909",
+      "source": "甲子光年(官网)",
+      "category": "科技/AI",
+      "via": "",
+      "date": "2026-11-06T00:00:00+00:00",
+      "summary": "当世界模型从生成转向决策，商业场景成了它最严苛、也最值钱的考场。\n近日，总部位于硅谷的Aimotion宣布，知名AI科学家李沐出任公司联合创始人兼CTO，主导下一代产业级AI技术体系建设。他将继续担任Boson AI联合创始人兼CTO。\n双方将联合攻关产业级世界模型与商业AI Agent：Boson AI提供底层模型能力，Aimotion提供真实产业场景，试图打通从基础技术到产业应用的闭环。\n李沐的动向向来被当作一种AI圈的信号。这一次，他的新头衔没有落在“更大的基座模型”上，而是落在了一个具体行业的具体流程里——长程销售。\n1.一条工程化路径\n李沐的履历，几乎是深度学习工程化的一条主线。\n2",
+      "has_full_text": true
+    },
+    {
+      "id": "fe3a47a273cd",
+      "title": "北大数院07级“白金一代”，人才梯队的背后是代代托举",
+      "url": "https://www.jazzyear.com/article_info.html?id=1880",
+      "source": "甲子光年(官网)",
+      "category": "科技/AI",
+      "via": "",
+      "date": "2026-11-06T00:00:00+00:00",
+      "summary": "北大数院07级“白金一代”，人才梯队的背后是代代托举\n- \n                        \n                        89075\n- \n                        \n                        5098\n- \n                        \n                        2305\n- \n                        \n                        0\n评论",
+      "has_full_text": true
+    },
+    {
+      "id": "8682921a1e25",
+      "title": "直击2026骁龙峰会：2nm旗舰首秀，但Agent正在重塑骁龙",
+      "url": "https://www.jazzyear.com/article_info.html?id=1871",
+      "source": "甲子光年(官网)",
+      "category": "科技/AI",
+      "via": "",
+      "date": "2026-11-06T00:00:00+00:00",
+      "summary": "从一套终端芯片平台，走向支撑个人AI跨设备运行的计算底座。\n作者｜王博\n发自美国夏威夷\n9月22日，美国夏威夷茂宜岛，高通在2026骁龙峰会上发布了新一代旗舰移动平台——第六代骁龙8超级至尊版和第六代骁龙8至尊版。\n这是高通首次将2nm工艺用于旗舰移动平台。两款平台均搭载最高5GHz的Oryon CPU和重新设计的Hexagon NPU；其中，第六代骁龙8超级至尊版还在Adreno GPU中首次加入Matrix Cores，并支持8K/60fps视频拍摄。\n单纯看数据，很容易让这次发布落入一场围绕性能、功耗和影像参数的讨论。\n但在今年的峰会中，高通和到场嘉宾反复强调关键词是：Agentic A",
       "has_full_text": true
     },
     {
