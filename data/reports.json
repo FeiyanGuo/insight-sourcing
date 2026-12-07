@@ -1,6 +1,160 @@
 {
   "reports": [
     {
+      "id": "bda32a6b10dc",
+      "title": "Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/where-trailblazer-meets-tradition-figen-ulgen-at-daiichi-life-group",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-07T00:00:00+00:00",
+      "summary": "Daiichi’s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime employment in the age of AI, and why success by 2030 means no one will notice the AI at all.",
+      "has_full_text": false
+    },
+    {
+      "id": "3b448d2fc9e2",
+      "title": "甲小姐对话李志飞：理解Sora，复现Sora",
+      "url": "https://www.jazzyear.com/article_info.html?id=1247",
+      "source": "甲子光年(官网)",
+      "category": "科技/AI",
+      "via": "",
+      "date": "2026-12-06T00:00:00+00:00",
+      "summary": "我们越来越接近大一统，接近智能的本质。\n作者｜甲小姐 刘杨楠\n经过1个月的发酵，国内AI从业者们对Sora的态度正发生着微妙的转变，从最初的震撼，到被未知裹挟的好奇、质疑，再到最近开始隐约出现“复现Sora”的潮流。\n1份技术报告，32篇引用论文，一些画面堪比电影镜头的demo和1个故作高深的“世界模拟器”概念就是OpenAI给出的全部，没有技术论文，也没有可公开体验的产品入口。\nOpenAI给全世界出了一系列谜题——Sora的技术架构到底是什么？和ChatGPT有什么联系？训练Sora是否会烧掉更多资金和算力？开源有机会反超Sora吗？OpenAI口中的“世界模拟器”到底是什么......？",
+      "has_full_text": true
+    },
+    {
+      "id": "ad4ec4ceb24d",
+      "title": "Reflections from COP31: For companies, ‘a practical shift to action’",
+      "url": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-04T00:00:00+00:00",
+      "summary": "The official negotiations did not result in an agreement, but the United Nations Conference of the Parties in Antalya highlighted the business case for climate action—whether the threefold returns on adaptation spending or increasingly cost-competitive clean technologies.",
+      "has_full_text": false
+    },
+    {
+      "id": "073a1fce112c",
+      "title": "Heeding the call to serve: An interview with Doug Beck",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-04T00:00:00+00:00",
+      "summary": "The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.",
+      "has_full_text": false
+    },
+    {
+      "id": "d3c31d771200",
+      "title": "Bridging the AI value gap",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-04T00:00:00+00:00",
+      "summary": "Capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments to a full redesign of their operating model.",
+      "has_full_text": false
+    },
+    {
+      "id": "35f50ec2dfe6",
+      "title": "Author Talks: Why broken hierarchies are so hard to fix",
+      "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-04T00:00:00+00:00",
+      "summary": "Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir Halevy explores what separates healthy hierarchies from harmful ones.",
+      "has_full_text": false
+    },
+    {
+      "id": "1139eb8280a7",
+      "title": "Not too big or too small: The Goldilocks level for rewiring government",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/not-too-big-or-too-small-the-goldilocks-level-for-rewiring-government",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-03T00:00:00+00:00",
+      "summary": "The key to scaling government digital transformations may lie in choosing the right unit of change: end-to-end domains rather than individual use cases or entire agencies.",
+      "has_full_text": false
+    },
+    {
+      "id": "6a4c6a8a3bf1",
+      "title": "AI is changing the way consumers shop. Are CMOs ready?",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-03T00:00:00+00:00",
+      "summary": "The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. Five capabilities can help CMOs close the gap.",
+      "has_full_text": false
+    },
+    {
+      "id": "fb372cd6cc8d",
+      "title": "Insurance’s moonshot: Automated, end-to-end claims processing",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/insurances-moonshot-automated-end-to-end-claims-processing",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-03T00:00:00+00:00",
+      "summary": "Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and achieve a goal long thought to be impossible.",
+      "has_full_text": false
+    },
+    {
+      "id": "d1c206640a26",
+      "title": "How federal leaders can help unlock US defense manufacturing",
+      "url": "https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-02T00:00:00+00:00",
+      "summary": "A survey of 150 US defense suppliers reveals how government and industry can work together to achieve the production levels required to meet surging demand.",
+      "has_full_text": false
+    },
+    {
+      "id": "2760a972f902",
+      "title": "The AI value gap: Adoption everywhere, value still emerging",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-02T00:00:00+00:00",
+      "summary": "AI adoption is widespread, but its impact has yet to appear in most companies’ earnings. Closing that gap requires more than deploying new technology: organizations need to rethink how they operate to convert AI investments into measurable, lasting value.",
+      "has_full_text": false
+    },
+    {
+      "id": "f81d90d3c9d8",
+      "title": "Agentic supply chain: A new operating model for a volatile world",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-01T00:00:00+00:00",
+      "summary": "Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves to target the biggest risks, and use AI agents to act before shortages hit.",
+      "has_full_text": false
+    },
+    {
+      "id": "233daaa60d33",
+      "title": "Fixing the AI bottleneck: Get more value from the compute you already have",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-01T00:00:00+00:00",
+      "summary": "Smarter allocation of compute could be worth $68 billion of additional economic value.",
+      "has_full_text": false
+    },
+    {
+      "id": "65afa038317b",
+      "title": "The outlook for packaging demand in North America: Lessons from grocery",
+      "url": "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-12-01T00:00:00+00:00",
+      "summary": "The latest grocery research points to a packaging market facing uneven growth, changing consumer needs, and increasing pressure to adapt.",
+      "has_full_text": false
+    },
+    {
       "id": "9a6d543e9256",
       "title": "State of Fashion 2027: Designing the next wave of growth",
       "url": "https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion",
@@ -9,6 +163,50 @@
       "via": "",
       "date": "2026-11-30T00:00:00+00:00",
       "summary": "In a low-growth 2027, there are still emerging demand pockets, from hot spot US cities to Gen Z's small splurges, while AI makes it cheaper than ever for new brands to compete.",
+      "has_full_text": false
+    },
+    {
+      "id": "26026730fb88",
+      "title": "The pharma operations reset: Choosing what matters",
+      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-30T00:00:00+00:00",
+      "summary": "Faster launches, regionalized networks, and AI are expanding pharma’s operational agenda. Portfolio economics can help leaders concentrate capital, talent, and attention.",
+      "has_full_text": false
+    },
+    {
+      "id": "f388f6a412b8",
+      "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients",
+      "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-30T00:00:00+00:00",
+      "summary": "Working with McKinsey, UK infrastructure services company M Group redesigned its operating model to improve productivity, service quality, and scalability. By standardizing operational support while preserving local flexibility, the company is delivering better outcomes for clients and creating a foundation for automation and AI.",
+      "has_full_text": false
+    },
+    {
+      "id": "ceb03c168b5b",
+      "title": "How cash optimization can make AI pay for itself",
+      "url": "https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-30T00:00:00+00:00",
+      "summary": "Manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology itself can help free up cash—and fund the next wave of AI and automation.",
+      "has_full_text": false
+    },
+    {
+      "id": "5e46e4dc9011",
+      "title": "Executive brief: How Ohio can play to win in the next economy",
+      "url": "https://www.mckinsey.com/industries/social-sector/our-insights/executive-brief-how-ohio-can-play-to-win-in-the-next-economy",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-30T00:00:00+00:00",
+      "summary": "Ohio is the best state for business in the United States. Carving a path to continued leadership and sustainable prosperity in the rapidly evolving next economy demands bold action.",
       "has_full_text": false
     },
     {
@@ -306,6 +504,17 @@
       "via": "",
       "date": "2026-11-16T00:00:00+00:00",
       "summary": "Sustainability is a defining challenge of our time. Here’s how CEOs can move beyond merely balancing competing demands to actively creating strategic advantage.",
+      "has_full_text": false
+    },
+    {
+      "id": "401db4d44dc6",
+      "title": "McKinsey Global Institute: Trade’s $4 trillion Achilles’ heel is also an opportunity",
+      "url": "https://www.mckinsey.com/mgi/media-center/mckinsey-global-institute-trades-4-trillion-achilles-heel-is-also-an-opportunity",
+      "source": "麦肯锡",
+      "category": "战略/综合",
+      "via": "",
+      "date": "2026-11-16T00:00:00+00:00",
+      "summary": "On Nov. 6, the U.S. Defense Logistics Agency announced up to $2 billion to buy strategic and critical materials for the National Defense Stockpile. DLA aims to create targeted demand signals to enable domestic production. In fact, the United States produces a small fraction of many of the critical minerals it uses, including less than 1% of the most common type of rare-earth magnet it uses. In other words, these products are among America’s “Achilles’ Heels,” write Shubham Singhal, Jeongmin Seong, and Tiago Devesa in Fortune.",
       "has_full_text": false
     },
     {
